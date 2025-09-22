@@ -1,6 +1,6 @@
 subject = "Название предмета"
 description = "Лекции"
-term = 4 # номер семестра
+term = 1 # номер семестра
 authors = [
   "Егор Смирнов",
   "Артём Рудяк",
@@ -21,8 +21,9 @@ authors = [
 
 [sections]
 numbering = true
-prefix = "Вопрос"
+prefix = "Лекция "
 sections = [
-  "Жить или не жить?"
+  "Тема 1.",
+  "Тема 2.",
 ]
 
